@@ -61,6 +61,8 @@ class Vector {
   @override String toString() => "<$row, $col>";
 }
 
+Vector midpointOf(Vector a, Vector b) => (b + a) ~/ 2;
+
 const List<Vector> orthogonals = [
   const Vector(-1, 0), const Vector(1, 0),
   const Vector(0, -1), const Vector(0, 1)
